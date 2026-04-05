@@ -1,0 +1,22 @@
+.instagram{
+    padding: 85px 0;
+    &__content{
+        &__kitchen{
+            .title{
+                @include title($black, 300, 36px);
+            }
+        }
+        &__imgs{
+            display: flex;
+            gap: 14px;
+            margin-top: 50px;
+            margin-left: -50px;
+            .img{
+                width: 296px;
+                height: 299px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+        }
+    }
+}

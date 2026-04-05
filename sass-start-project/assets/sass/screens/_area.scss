@@ -1,0 +1,50 @@
+.area{
+    padding: 80px 120px;
+    background-color: #F2F4FA;
+    &__content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        &__ww{
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            .title{
+                @include title($black, 300, 36px);
+                color: #3F4255;
+            }
+            .text{
+                @include text($black, 400);
+                max-width: 250px;
+                color: #3F4255;
+            }
+        }
+        &__map{ 
+            display: flex;
+            gap: 4px;
+            input{
+                width: 336px;
+                height: 72px;
+                font-size: 16px;
+                font-weight: 400;
+                border-radius: 4px;
+                padding-left: 20px;
+                border: none;
+                background-color: $white;
+            }
+            .link{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                 width: 88px;
+                 height: 72px;
+                 border-radius: 4px;
+                 color: #B79C10;
+                background-color: #FFE145;
+                &:active{
+                    transform: scale(0.95);
+                }
+            }
+        }
+    }
+}

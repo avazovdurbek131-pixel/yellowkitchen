@@ -1,0 +1,536 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: "poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 0.4rem;
+  height: 0.4rem;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #000;
+  border-radius: 1rem;
+}
+
+input {
+  border: 0;
+  padding-left: 10px;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  /* white-space: nowrap; */
+}
+
+li {
+  list-style-type: none;
+}
+
+.container {
+  width: 1320px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+@media (max-width: 1399px) {
+  .container {
+    width: 1140px;
+  }
+}
+@media (max-width: 1199px) {
+  .container {
+    width: 960px;
+  }
+}
+@media (max-width: 991px) {
+  .container {
+    width: 720px;
+  }
+}
+@media (max-width: 767px) {
+  .container {
+    width: 540px;
+  }
+}
+@media (max-width: 575px) {
+  .container {
+    width: 100%;
+  }
+}
+.header {
+  position: fixed;
+  width: 100%;
+  height: 52px;
+  background-color: #ffffff;
+  border-bottom: 2px solid #9093A6;
+}
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  height: 100%;
+}
+.header__nav__logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+.header__nav__user {
+  display: flex;
+  gap: 48px;
+  list-style-type: none;
+}
+.header__nav__user a {
+  color: #9093A6;
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.header__nav__user .linkk {
+  box-shadow: 0px 8px 40px 0px rgba(0, 0, 0, 0.0784313725);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.intro {
+  padding: 120px 0;
+}
+.intro__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.intro__content__el {
+  display: flex;
+  flex-direction: column;
+  gap: 88px;
+}
+.intro__content__el .title {
+  font-size: 58px;
+  color: #000;
+  font-weight: 700;
+  font-family: "poppins", sans-serif;
+}
+.intro__content__el .order {
+  display: flex;
+  gap: 24px;
+}
+.intro__content__el .order__delivery {
+  text-align: center;
+  padding: 18.5px 24px;
+  border-radius: 5px;
+  border: solid 2px #FFE145;
+  transition: all 0.3s ease;
+}
+.intro__content__el .order__delivery:active {
+  transform: scale(0.95);
+}
+.intro__content__el .order__delivery:hover {
+  background-color: #FFE145;
+  color: #ffffff;
+}
+.intro__content__el .order__delivery .subtitle {
+  font-size: 16px;
+  font-weight: 700;
+}
+.intro__content__el .order__delivery {
+  font-size: 12px;
+  font-weight: 400;
+  color: #000;
+}
+.intro__content__img .salat {
+  width: 800px;
+  height: 705px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.intro .fresh {
+  background-color: #ffffff;
+  margin-left: -125px;
+  width: 870px;
+  height: 105px;
+  display: flex;
+  gap: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.intro .fresh:hover {
+  transform: scale(1);
+  box-shadow: 0px 8px 40px 0px rgba(0, 0, 0, 0.0784313725);
+}
+.intro .fresh .paris {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-left: 30px;
+}
+.intro .restaurant {
+  margin-top: 50px;
+}
+.intro .restaurant__all {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.intro .restaurant__all__title {
+  font-size: 36px;
+  color: #000;
+  font-weight: 300;
+  font-family: "poppins", sans-serif;
+}
+.intro .restaurant__all__link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 118px;
+  height: 50px;
+  border-radius: 4px;
+  color: #9093A6;
+  background-color: #F2F4FA;
+}
+.intro .restaurant__all__link:active {
+  transform: scale(0.95);
+}
+.intro .restaurant .swiper {
+  margin-top: 50px;
+  position: relative;
+}
+.intro .restaurant .swiper-wrapper {
+  display: flex;
+  gap: 24px;
+}
+.intro .restaurant .swiper-wrapper .swiper-slide {
+  width: 346px;
+  height: 296px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0px 2px 16px 0px rgba(60, 62, 74, 0.0784313725);
+}
+.intro .restaurant .swiper-wrapper .swiper-slide .burger {
+  width: 264px;
+  height: 186px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.intro .restaurant .swiper-wrapper .icon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  position: absolute;
+}
+
+.area {
+  padding: 80px 120px;
+  background-color: #F2F4FA;
+}
+.area__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.area__content__ww {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.area__content__ww .title {
+  font-size: 36px;
+  color: #000;
+  font-weight: 300;
+  font-family: "poppins", sans-serif;
+  color: #3F4255;
+}
+.area__content__ww .text {
+  font-size: 12px;
+  font-weight: 400;
+  color: #000;
+  max-width: 250px;
+  color: #3F4255;
+}
+.area__content__map {
+  display: flex;
+  gap: 4px;
+}
+.area__content__map input {
+  width: 336px;
+  height: 72px;
+  font-size: 16px;
+  font-weight: 400;
+  border-radius: 4px;
+  padding-left: 20px;
+  border: none;
+  background-color: #ffffff;
+}
+.area__content__map .link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 88px;
+  height: 72px;
+  border-radius: 4px;
+  color: #B79C10;
+  background-color: #FFE145;
+}
+.area__content__map .link:active {
+  transform: scale(0.95);
+}
+
+.Specialities {
+  padding: 72px 0;
+}
+.Specialities__content__ell {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.Specialities__content__ell .title {
+  font-size: 36px;
+  color: #000;
+  font-weight: 300;
+  font-family: "poppins", sans-serif;
+}
+.Specialities__content__ell .link {
+  width: 118px;
+  height: 50px;
+  border-radius: 5px;
+  background-color: #F2F4FA;
+  color: #9093A6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Specialities__content__ell .link:active {
+  transform: scale(0.95);
+}
+.Specialities__content__chicken {
+  margin-top: 50px;
+}
+.Specialities__content__chicken .swiper1 {
+  display: flex;
+  gap: 14px;
+}
+.Specialities__content__chicken .swiper1 .swiper-wrapper .swiper-slide {
+  width: 116px;
+  height: 136px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 2px 16px 0px rgba(60, 62, 74, 0.0784313725);
+}
+.Specialities__content__chicken .swiper1 .swiper-wrapper .swiper-slide .bagel {
+  width: 48px;
+  height: 48px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.Specialities__content__chicken .swiper1 .swiper-wrapper .swiper-slide .text {
+  font-size: 16px;
+  font-weight: 300;
+  color: #000;
+}
+
+.limon {
+  padding: 80px 0;
+  background-color: #F2F4FA;
+}
+.limon__content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.limon__content img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.limon__content__img {
+  margin-left: -30px;
+  width: 100%;
+  height: 285px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.limon__content__wrap {
+  position: absolute;
+  display: flex;
+}
+.limon__content__wrap .kitchen {
+  width: 183px;
+  height: 186px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.limon__content__wrap .kitchen__img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.map {
+  padding: 72px 0;
+}
+.map__content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.map__content img {
+  margin-left: -30px;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.instagram {
+  padding: 85px 0;
+}
+.instagram__content__kitchen .title {
+  font-size: 36px;
+  color: #000;
+  font-weight: 300;
+  font-family: "poppins", sans-serif;
+}
+.instagram__content__imgs {
+  display: flex;
+  gap: 14px;
+  margin-top: 50px;
+  margin-left: -50px;
+}
+.instagram__content__imgs .img {
+  width: 296px;
+  height: 299px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 8px;
+}
+
+.footer {
+  padding: 164px 0;
+  background-color: #3F4255;
+}
+.footer__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer__content__yellow {
+  margin-top: -130px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.footer__content__yellow img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.footer__content__yellow img .logo {
+  width: 195px;
+  height: 25px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.footer__content__yellow .text {
+  border-bottom: solid 1px #fff;
+  width: 296px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer__content__yellow .app {
+  display: flex;
+  gap: 10px;
+}
+.footer__content__yellow .app .link {
+  width: 85px;
+  height: 27px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.footer__content__yellow .app .link:active {
+  transform: scale(0.95);
+}
+.footer__content__yellow .app .link img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.footer__content__nav {
+  margin-top: -40px;
+  margin-left: 100px;
+}
+.footer__content__nav .about {
+  margin-bottom: -150px;
+  display: flex;
+  gap: 190px;
+  color: #ffffff;
+}
+.footer__content__nav .about .title {
+  font-weight: 600;
+  font-size: 20px;
+}
+.footer__content__nav .navigation {
+  display: flex;
+  gap: 195px;
+  margin-top: -100px;
+}
+.footer__content__nav .navigation .concept {
+  margin-top: 190px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer__content__nav .navigation .concept .link {
+  color: #fff;
+}
+.footer__content .twitter {
+  display: flex;
+  justify-content: space-between;
+}
+.footer__content .twitter .icons {
+  display: flex;
+  gap: 20px;
+}
+.footer__content .twitter .icons__link {
+  color: blue;
+  font-size: 20px;
+}/*# sourceMappingURL=index.css.map */

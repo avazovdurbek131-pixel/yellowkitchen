@@ -1,0 +1,130 @@
+.intro{
+    padding: 120px 0;
+    &__content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        &__el{
+            display: flex;
+            flex-direction: column;
+            gap: 88px;
+            .title{
+                @include title($black, 700);
+            }
+            .order{
+                display: flex;
+                gap: 24px;
+
+                &__delivery{
+                    text-align: center;
+                    padding: 18.5px 24px;
+                    border-radius: 5px;
+                    border: solid 2px #FFE145;
+                    transition: $tr;
+                    &:active{
+                        transform: scale(0.95);
+                    }
+                    &:hover{
+                        background-color: #FFE145;
+                        color: $white;
+                    }
+                    .subtitle{
+                        font-size: 16px;
+                        font-weight: 700;
+                    }
+                    @include text($black, 400);
+                }
+            }
+        }
+        &__img{
+            // width: 100%;
+            .salat{
+                width: 800px;
+                height: 705px;
+                object-fit: cover;
+            }
+        }
+    }
+    .fresh{
+        background-color: $white;
+        margin-left: -125px;
+        width: 870px;
+        height: 105px;
+        display: flex;
+        gap: 40px;
+        cursor: pointer;
+        transition: $tr;
+        &:hover{
+            transform: scale(1);
+            box-shadow: $bs-shadow;
+           
+        }
+        .paris{
+            display: flex;
+            gap: 16px;
+            align-items: center;
+             margin-left: 30px;
+        }
+    }
+    .restaurant{
+      margin-top: 50px;
+      &__all{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        &__title{
+            @include title($black, 300, 36px);
+        }
+        &__link{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            // text-align: center;
+             width: 118px;
+             height: 50px;
+             border-radius: 4px;
+             color: #9093A6;
+            background-color: #F2F4FA;
+            &:active{
+                transform: scale(0.95);
+            }
+        }
+      }
+
+      .swiper{
+        margin-top: 50px;
+        position: relative;
+        &-wrapper{
+            display: flex;
+            gap: 24px;
+            .swiper-slide{
+                width: 346px;
+                height: 296px;
+                border-radius: 5px;
+                background-color: $white;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                box-shadow: $card-shaadow;
+               
+                .burger{
+                    width: 264px;
+                    height: 186px;
+                    object-fit: cover;
+                }
+            }
+            .icon{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 24px;
+                position: absolute;
+
+            }
+            }
+        }
+      }
+
+
+}
